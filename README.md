@@ -57,6 +57,9 @@ A curated list of open-source projects, libraries, and frameworks built with **G
 - **[LLM-Bot-Go](https://github.com/llmbot/go-llm-bot)**  
   A conversational AI chatbot framework in Go, integrating LLMs for building advanced dialog-based applications.  
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)**  
+  MIT-licensed Go (Kratos) + React self-hosted AI API gateway and token relay with OpenAI and Anthropic compatibility, multi-upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.  
+
 ---
 
 ### Contributing  
